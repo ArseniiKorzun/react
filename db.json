@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Олена Коваль",
+      "email": "olena@example.com",
+      "phone": "+380501112233",
+      "active": true
+    },
+    {
+      "id": "2",
+      "name": "Андрій Мельник",
+      "email": "andriy@example.com",
+      "phone": "+380671234567",
+      "active": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
